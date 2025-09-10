@@ -1,0 +1,87 @@
+## Ignore Visual Studio files
+.vs/
+.vscode/
+*.user
+*.suo
+
+## Ignore build results
+bin/
+obj/
+out/
+
+## Ignore Rider IDE files
+.idea/
+
+## Ignore NuGet packages
+*.nupkg
+packages/
+*.snupkg
+
+## Ignore DotCover, JetBrains
+*.dotCover
+
+## Ignore test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.log
+
+## Ignore EF Core Migrations snapshot history (optional)
+Migrations/_*.cs
+
+## Ignore user secrets
+secrets.json
+
+## Ignore publish folder
+publish/
+App_Data/
+
+## Ignore logs
+*.log
+logs/
+
+## Ignore local configuration
+appsettings.Development.json
+
+## Ignore generated files
+Generated_Code/
+
+## Ignore system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Ignore temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*.sln.docstates
+
+## Ignore Mac/Linux system files
+.DS_Store
+*.iml
+.idea/
+
+# Ignore environment files
+.env
+
+## Ignore dump files
+*.dmp
+*.mdmp
+*.stackdump
+
+# Ignore ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Ignore Node.js stuff if using frontend in same repo
+node_modules/
+dist/
+build/
+
+# Ignore Git configuration files
+.gitconfig
+
